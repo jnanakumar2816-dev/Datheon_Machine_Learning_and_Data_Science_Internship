@@ -158,6 +158,6 @@ I sincerely thank Datheon for providing this opportunity to gain practical knowl
 **Aishwarya**  
 B.E. – Artificial Intelligence and Machine Learning
 
-**GitHub:** [aishwarya-sudo1905](https://github.com/aishwarya-sudo1905)
+**GitHub:** [jnanakumar2816-dev](https://github.com/jnanakumar2816-dev)
 
-**LinkedIn:** [aish-ml-engineer](https://www.linkedin.com/in/aish-ml-engineer)
+
